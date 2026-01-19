@@ -1,0 +1,9 @@
+{
+  "name": "PropAI - AI 부동산 중개 플랫폼",
+  "description": "빅데이터와 AI를 활용하여 공인중개사의 생산성을 높이고 투자자에게 정밀한 데이터를 제공하는 차세대 부동산 솔루션입니다.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
